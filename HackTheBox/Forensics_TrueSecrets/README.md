@@ -154,4 +154,3 @@ HTB{570r1ng_53cr37_1n_m3m0ry_15_n07_g00d}
 | `decrypt_logs.py` | Giải mã log DES của AgentServer |
 | `logs/` | Output gốc của từng lệnh |
 | `images/` | Ảnh chụp terminal từng bước |
-| `make_transcripts.sh`, `render.py`, `render_all.sh` | Tạo lại ảnh từ output thật |

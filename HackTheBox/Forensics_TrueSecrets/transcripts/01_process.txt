@@ -1,9 +1,0 @@
-$ vol -f TrueSecrets.raw windows.pslist | grep -iE "PID|TrueCrypt|7zFM|cmd|conhost"
-PID   PPID  ImageFileName  CreateTime
-2128  1464  TrueCrypt.exe  2022-12-14 21:08:31.000000 UTC
-2176  1464  7zFM.exe       2022-12-14 21:22:44.000000 UTC
-272   368   conhost.exe    2022-12-14 21:33:28.000000 UTC
-
-$ vol -f TrueSecrets.raw windows.cmdline | grep -iE "TrueCrypt|7zFM"
-2128  TrueCrypt.exe  "C:\Program Files\TrueCrypt\TrueCrypt.exe" 
-2176  7zFM.exe       "C:\Program Files\7-Zip\7zFM.exe" "C:\Users\IEUser\Documents\backup_development.zip"
