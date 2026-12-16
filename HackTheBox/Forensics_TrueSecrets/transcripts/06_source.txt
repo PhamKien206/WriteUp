@@ -1,0 +1,19 @@
+$ icat dev_dec.img 519 > AgentServer.cs && sed -n "44,61p" AgentServer.cs
+    {
+        string key = "AKaPdSgV";
+        string iv = "QeThWmYq";
+        byte[] keyBytes = Encoding.UTF8.GetBytes(key);
+        byte[] ivBytes = Encoding.UTF8.GetBytes(iv);
+        byte[] inputBytes = System.Text.Encoding.UTF8.GetBytes(pt);
+        
+        using (DESCryptoServiceProvider dsp = new DESCryptoServiceProvider())
+        {
+            var mstr = new MemoryStream();
+            var crystr = new CryptoStream(mstr, dsp.CreateEncryptor(keyBytes, ivBytes), CryptoStreamMode.Write);
+            crystr.Write(inputBytes, 0, inputBytes.Length);
+            crystr.FlushFinalBlock();
+            return Convert.ToBase64String(mstr.ToArray());
+        }
+    }
+}
+

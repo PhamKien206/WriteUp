@@ -1,0 +1,6 @@
+0x724c038	\Users\IEUser\Documents
+0xbbf6158	\Users\IEUser\Documents\backup_development.zip
+0xc50c550	\Users\IEUser\Documents\development.tc
+0xc520b68	\Users\IEUser\Documents\desktop.ini
+0xc54a0d8	\Users\Public\Documents
+0xc56e038	\Users\Public\Documents

@@ -1,0 +1,6 @@
+$ vol -f TrueSecrets.raw windows.filescan > filescan.txt
+$ grep -i "IEUser\\Documents" filescan.txt
+0x724c038  \Users\IEUser\Documents
+0xbbf6158  \Users\IEUser\Documents\backup_development.zip
+0xc50c550  \Users\IEUser\Documents\development.tc
+0xc520b68  \Users\IEUser\Documents\desktop.ini
