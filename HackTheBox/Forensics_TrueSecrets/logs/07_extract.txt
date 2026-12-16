@@ -1,9 +1,0 @@
-[+] inode 617 -> sessions/5818acbe-68f1-4176-a2f2-8c6bcb99f9fa.log.enc
-[+] inode 622 -> sessions/c65939ad-5d17-43d5-9c3a-29c6a7c31a32.log.enc
-[+] inode 691 -> sessions/de008160-66e4-4d51-8264-21cbc27661fc.log.enc
-total 6
-drwxrwxrwx 1 trung_kien trung_kien 512 Dec 16 17:02 .
-drwxrwxrwx 1 trung_kien trung_kien 512 Dec 16 17:02 ..
--rwxrwxrwx 1 trung_kien trung_kien 549 Dec 16 17:02 5818acbe-68f1-4176-a2f2-8c6bcb99f9fa.log.enc
--rwxrwxrwx 1 trung_kien trung_kien 549 Dec 16 17:02 c65939ad-5d17-43d5-9c3a-29c6a7c31a32.log.enc
--rwxrwxrwx 1 trung_kien trung_kien 734 Dec 16 17:02 de008160-66e4-4d51-8264-21cbc27661fc.log.enc

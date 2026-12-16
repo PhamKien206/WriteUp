@@ -83,7 +83,7 @@ vol -f TrueSecrets.raw windows.truecrypt.Passphrase
 ### Bước 5 – Giải mã container `development.tc`
 
 Cách thông thường là `cryptsetup --type tcrypt open development.tc dev` (cần root) hoặc mount bằng VeraCrypt (bật chế độ TrueCrypt).
-Ở đây mình viết script [`tc_decrypt.py`](tc_decrypt.py) để giải mã mà không cần root:
+Ở đây mình viết script `tc_decrypt.py` để giải mã mà không cần root:
 
 1. 64 byte đầu là **salt**. Header khóa được dẫn xuất bằng PBKDF2 (thử RIPEMD-160/SHA-512/Whirlpool).
 2. Giải mã header (byte 64–511) bằng AES-XTS. Nếu header đúng thì 4 byte đầu là magic `TRUE`.
@@ -123,7 +123,7 @@ Key và IV bị hardcode, nên chỉ cần đảo ngược quy trình là đọc
 
 ### Bước 7 – Giải mã log và lấy flag
 
-Script [`extract.sh`](extract.sh) dùng `icat` trích các file `.log.enc`. Sau đó [`decrypt_logs.py`](decrypt_logs.py) giải mã từng dòng: Base64 decode, rồi DES-CBC decrypt, rồi bỏ padding PKCS7.
+Script `extract.sh` dùng `icat` trích các file `.log.enc`. Sau đó `decrypt_logs.py` giải mã từng dòng: Base64 decode, rồi DES-CBC decrypt, rồi bỏ padding PKCS7.
 
 ```bash
 bash extract.sh
@@ -144,13 +144,3 @@ HTB{570r1ng_53cr37_1n_m3m0ry_15_n07_g00d}
 
 - Passphrase của TrueCrypt bị **cache trong RAM**. Chỉ cần một memory dump là mở được container mã hóa ("storing secrets in memory is not good").
 - Malware dùng **DES với key/IV hardcode** trong mã nguồn. Ai có mã nguồn cũng giải mã được toàn bộ log C2.
-
-### File trong thư mục writeup
-
-| File | Mô tả |
-|---|---|
-| `tc_decrypt.py` | Giải mã container TrueCrypt bằng passphrase (không cần root) |
-| `extract.sh` | Trích các file `*.log.enc` từ image FAT bằng `icat` |
-| `decrypt_logs.py` | Giải mã log DES của AgentServer |
-| `logs/` | Output gốc của từng lệnh |
-| `images/` | Ảnh chụp terminal từng bước |

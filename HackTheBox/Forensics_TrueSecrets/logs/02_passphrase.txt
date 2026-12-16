@@ -1,5 +1,0 @@
-Volatility 3 Framework 2.28.2
-
-Offset	Length	Password
-
-0x89ebf064	28	X2Hk2XbEJqWYsh8VdbSYg6WpG9g7

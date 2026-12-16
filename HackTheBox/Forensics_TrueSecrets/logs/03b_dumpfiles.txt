@@ -1,6 +1,0 @@
-Volatility 3 Framework 2.28.2
-
-Cache	FileObject	FileName	Result
-
-DataSectionObject	0xbbf6158	backup_development.zip	file.0xbbf6158.0x839339d0.DataSectionObject.backup_development.zip.dat
-SharedCacheMap	0xbbf6158	backup_development.zip	file.0xbbf6158.0x9185db40.SharedCacheMap.backup_development.zip.vacb
