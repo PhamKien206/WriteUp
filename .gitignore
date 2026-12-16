@@ -1,0 +1,16 @@
+# Evidence lớn - không đẩy lên GitHub
+*.raw
+*.vmem
+*.mem
+*.E01
+*.dd
+*.pcap
+*.pcapng
+*.zip
+*.7z
+*.rar
+*.gz
+*.xz
+__pycache__/
+.DS_Store
+Thumbs.db
